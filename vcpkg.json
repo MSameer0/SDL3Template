@@ -1,0 +1,12 @@
+{
+  "name": "sdl3-template",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "sdl3",
+    {
+      "name": "sdl3-image",
+      "features": ["png", "jpeg"]
+    },
+    "sdl3-ttf"
+  ]
+}
